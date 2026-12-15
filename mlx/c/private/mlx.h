@@ -12,6 +12,7 @@
 #include "mlx/c/private/graph_utils.h"
 #include "mlx/c/private/io.h"
 #include "mlx/c/private/map.h"
+#include "mlx/c/private/precompiled_graph.h"
 #include "mlx/c/private/stream.h"
 #include "mlx/c/private/string.h"
 #include "mlx/c/private/vector.h"
